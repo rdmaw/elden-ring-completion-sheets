@@ -37,7 +37,7 @@ Please open an issue or leave a comment on the [Steam Guide](https://steamcommun
   - [x] Ainsel River
   - [x] Altus Plateau
   - [x] Mt. Gelmir
-  - [ ] Leyndell
+  - [x] Leyndell
 - [ ] Rewrite the Walkthrough to its final version
 - [ ] Rewrite the DLC Walkthrough to its final version
 - [ ] Rewrite the NPC Walkthrough to its final version
