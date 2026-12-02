@@ -25,28 +25,34 @@
   <link rel="preload" href="/fonts/sheets.29a10b4354.woff2" as="font" type="font/woff2" crossorigin>
   <script>const t=document.documentElement,e=localStorage,a=e.getItem('theme'),n=e.getItem('active-profile')||'default',d=JSON.parse(e.getItem('eldenring-profiles')||'{}')[n]?.collapsed,m=window.matchMedia('(prefers-color-scheme: dark)').matches;if(null===a||'system'===a?t.setAttribute('data-theme',m?'dark':'light'):'dark'===a?t.setAttribute('data-theme','dark'):t.setAttribute('data-theme','light'),d){const t=Object.keys(d);if(t.length){const e=document.createElement('style');e.id='fouc',e.textContent=`#${t.join(',#')}{display:none!important}`,document.head.appendChild(e)}}const isCompact='true'===e.getItem('compact-checklists');t.classList.toggle('compact-checklists',isCompact);</script>
   <style>@font-face{font-family:sheets;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/sheets.29a10b4354.woff2)format("woff2")}:root{color-scheme:light dark;font-family:sheets,system-ui,sans-serif}[data-theme=light]{color-scheme:light;--background:oklch(99% .012 90);--text:oklch(from var(--background) .2 .005 h);--search:oklch(from var(--background) l 0 h);--button:oklch(from var(--background) calc(l - .03) calc(c - .01) h);--nav:oklch(72% .038 90);--nav-text:oklch(from var(--nav) calc(l - .4) c h);--nav-border:var(--nav-text);--progress-text:var(--background);--progress:oklch(56.5% .13 40);--done:oklch(54% .13 160);--link:oklch(54% .21 260);--red:oklch(54% .21 40);--note-text:oklch(from var(--nav) .2 .1 h);--note-bg:oklch(from var(--nav) .96 .015 h);--note-border:var(--nav);--badge:oklch(45% .02 220);--trophy:oklch(98% .04 80);--trophy-border:oklch(65% .2 80);--strong:550}[data-theme=dark]{color-scheme:dark;--background:oklch(23% .002 200);--text:oklch(from var(--background) .926 c h);--search:oklch(from var(--background) calc(l + .09) c h);--button:oklch(from var(--background) calc(l + .11) c h);--nav:oklch(from var(--background) calc(l + .05) c h);--nav-text:oklch(from var(--nav) calc(l + .65) c h);--nav-border:oklch(from var(--nav) calc(l + .25) c h);--progress-text:var(--text);--progress:oklch(48% .1 25);--done:oklch(48% .1 155);--link:oklch(61.2% .1 250);--red:oklch(63.1% .15 25);--note-text:oklch(from var(--background) .926 c h);--note-bg:oklch(from var(--background) .2 c h);--note-border:oklch(from var(--background) .4 c h);--badge:oklch(85% .03 220);--trophy:oklch(25% .02 70);--trophy-border:oklch(75% .1 70);--strong:600}:focus-visible{outline:2px solid var(--nav-text);border-radius:1px}*,:before,:after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:none;text-size-adjust:none;font-weight:400;line-height:1.6}body{background-color:var(--background);color:var(--text)}h1{font-size:2rem;font-weight:600;line-height:1.3}h2{margin-bottom:.25rem}h3{text-wrap:balance;margin-block:1.75rem .5rem}p{margin-bottom:1rem}a{color:var(--link);text-decoration:none}.red{color:var(--red)}h2,h3{font-size:1.3125rem;line-height:1.2}h2,h3,nav a{font-weight:500}strong{font-weight:var(--strong)}#search,.btn{color:var(--text);font-family:inherit;font-size:inherit;border-radius:4px}.collapsed,.compact-checklists .info,.hide-checked .checked,#hideSvg{display:none}#skip-link{position:absolute;transform:translateY(-120%)}nav{background-color:var(--nav);border-bottom:2px solid var(--nav-border);display:flex}.nav{align-items:center;width:100%;min-height:4rem;margin-inline:.5rem;display:flex}#menu-btn{background-color:var(--background);border:2px solid var(--nav-border);border-radius:4px;justify-content:center;align-items:center;width:3.4375rem;height:2.8125rem;display:flex}#menu-icon{width:2.125rem;height:2.125rem;color:var(--nav-text)}.nav-list{gap:.25rem;margin-left:auto;display:flex}.nav-list a{color:var(--nav-text);border:2px solid #0000;align-items:center;gap:.1875rem;padding-inline:.5rem;line-height:1;display:flex}.nav-list svg{width:1.5625rem;height:1.5625rem}#sidebar{position:fixed;transform:translate(-105%)}#sidebar[aria-hidden=false]{transform:translate(0)}main{width:min(100% - 9vi,85ch);margin-inline:auto}header{text-align:center;margin-block:2.5rem}#lead{text-wrap:balance;margin-block:1.25rem;font-size:1.2rem;font-weight:300}#toc{background:0 0;border-bottom:none;margin-bottom:1.75rem;line-height:1.7;display:block}#toc-list{margin-top:.5rem}#toc a{font-weight:400}nav span,.check-all{background-color:var(--progress);color:var(--progress-text);font:inherit;border:none;border-radius:4px;margin-left:.5rem;padding:.0625rem .25rem;font-weight:400}h2 span,.check-all{padding:.25rem .375rem}.done{background-color:var(--done)}.secondary{font-weight:400}.dlc{opacity:.75;padding-left:.4375rem;font-size:.75rem;text-decoration:none;display:inline-block}#search{background-color:var(--search);border:1px solid oklch(from var(--nav-border) l c h / .6);width:100%;height:2.375rem;margin-bottom:.75rem;padding-inline:.5em}#filter{flex-wrap:wrap;gap:.5rem;display:flex}#hide-btn{align-items:center;display:flex}#showSvg{width:1.5rem;height:1.5rem}.btn{background-color:var(--button);border:1px solid var(--nav-border);height:2rem;padding:.25rem .5rem}.collapse-btn{vertical-align:text-bottom;width:2.1875rem;height:1.8125rem;margin-right:.5rem;position:relative}.collapse-btn:before{content:"";border-style:solid;border-width:0 .1875rem .1875rem 0;width:.5625rem;height:.5625rem;margin:auto;position:absolute;inset:0;transform:translateY(-.125rem)rotate(45deg)}.collapse-btn[aria-expanded=true]:before{transform:translateY(.125rem)rotate(-135deg)}ul{list-style-type:none}li ul{padding-left:1.75rem}li{position:relative}.note{background-color:var(--note-bg);color:var(--note-text);border-left:7px solid var(--note-border);text-align:left;border-radius:0 4px 4px 0;margin:.5rem 0 .5rem .1875rem;padding:.625rem 1.25rem}#heads-up{margin-left:0}label{padding:.1875rem 0 .1875rem 1.875rem;display:inline-block}.checked{text-decoration:line-through}input[type=checkbox]{width:1.5em;height:1.5em;accent-color:var(--done);position:absolute;top:.3125rem;left:.1875rem}.badge{background-color:oklch(from var(--background) l .003 220);color:var(--badge);border:1px solid var(--badge);border-radius:4px;margin-right:.0625rem;padding:.125rem .1875rem;font-size:.875rem;font-weight:550}.trophy{background-color:var(--trophy);border:1px solid var(--trophy-border)}.missable,.missable .trophy{background-color:oklch(from var(--background) l .05 40);color:var(--red);border:1px solid var(--red)}kbd{white-space:nowrap;padding:.125rem .4375rem;font-size:.875rem}#up-btn{opacity:0}#scroll-sentinel{position:absolute;top:0}@media (width>=37.5em){.note{margin-left:1rem}label{padding-left:2.75rem}input[type=checkbox]{left:1rem}}</style>
-  <!-- Snowfall CSS start -->
+  <!-- Festive CSS start -->
   <style>
     .snowflake {
+      z-index: 9999;
+      user-select: none;
+      -webkit-user-select: none;
       position: fixed;
       top: -10%;
-      font-family: Arial, sans-serif;
-      font-size: .8em;
-      text-shadow: 0 0 3px #000;
       color: #fff;
-      -webkit-user-select: none;
-      user-select: none;
+      text-shadow: 0 0 3px #000;
+      font-family: Arial, sans-serif;
+      font-size: 0.8em;
       cursor: default;
       pointer-events: none;
       animation-name: shake;
       animation-duration: 3s;
       animation-timing-function: ease-in-out;
-      z-index: 9999;
     }
 
     .snowflake, .snowflake .inner {
       animation-iteration-count: infinite;
       animation-play-state: running;
+    }
+
+    .snowflake .inner {
+      animation-duration: 8.5s;
+      animation-name: fall;
+      animation-timing-function: linear;
     }
 
     @keyframes fall {
@@ -59,19 +65,13 @@
       50% { transform:translateX(80px); }
     }
 
-    .snowflake .inner {
-      animation-duration: 8.5s;
-      animation-name: fall;
-      animation-timing-function: linear;
-    }
-
     .snowflake:nth-of-type(1) { left: 10%; animation-delay: 1s; }
     .snowflake:nth-of-type(1) .inner { animation-delay: 1s; }
 
-    .snowflake:nth-of-type(2) { left: 95%; animation-delay: .7s; }
+    .snowflake:nth-of-type(2) { left: 95%; animation-delay: 0.7s; }
     .snowflake:nth-of-type(2) .inner { animation-delay: 7s; }
 
-    .snowflake:nth-of-type(3) { left: 20%; animation-delay: .5s; }
+    .snowflake:nth-of-type(3) { left: 20%; animation-delay: 0.5s; }
     .snowflake:nth-of-type(3) .inner { animation-delay: 6s; }
 
     .snowflake:nth-of-type(4) { left: 30%; animation-delay: 2s; }
@@ -107,26 +107,109 @@
     .snowflake:nth-of-type(14) { left: 15%; animation-delay: 1.2s; }
     .snowflake:nth-of-type(14) .inner { animation-delay: 4.2s; }
 
-    .snowflake:nth-of-type(15) { left: 35%; animation-delay: .8s; }
+    .snowflake:nth-of-type(15) { left: 35%; animation-delay: 0.8s; }
     .snowflake:nth-of-type(15) .inner { animation-delay: 6.5s; }
 
     .snowflake:nth-of-type(16) { left: 45%; animation-delay: 2s; }
     .snowflake:nth-of-type(16) .inner { animation-delay: 6.1s; }
 
-    .snowflake:nth-of-type(17) { left: 85%; animation-delay: .5s; }
+    .snowflake:nth-of-type(17) { left: 85%; animation-delay: 0.5s; }
     .snowflake:nth-of-type(17) .inner { animation-delay: 5.5s; }
+
+    .christmas-bulbs {
+      pointer-events: none;
+      position: relative;
+      height: 3.5rem;
+    }
+
+    .christmas-bulbs svg {
+      position: absolute;
+      top: -2px;
+      left: 0;
+      width: 100%;
+      height: 1.9rem;
+    }
+
+    .christmas-bulbs .small-wire {
+      display: none;
+    }
+
+    .christmas-bulbs path {
+      fill: none;
+      stroke: var(--nav-border);
+      stroke-width: 2;
+      stroke-linecap: round;
+      vector-effect: non-scaling-stroke;
+    }
+
+    .christmas-bulbs ul {
+      display: grid;
+      grid-template-columns: repeat(8, minmax(0, 1fr));
+      position: absolute;
+      top: 1.75rem;
+      left: 0;
+      width: 100%;
+      list-style: none;
+    }
+
+    .christmas-bulbs li {
+      justify-self: center;
+      position: relative;
+      width: 0.9rem;
+      height: 1.5rem;
+      background: var(--bulb-color);
+      box-shadow: 0 3px 14px 2px var(--bulb-color);
+      border-radius: 50%;
+      animation: christmas-bulb-flash 2s ease-in-out infinite;
+    }
+
+    .christmas-bulbs li::before {
+      content: "";
+      position: absolute;
+      top: -0.3rem;
+      left: 50%;
+      width: 0.5rem;
+      height: 0.35rem;
+      background: var(--nav-border);
+      border-radius: 2px 2px 0 0;
+      transform: translateX(-50%);
+    }
+
+    .christmas-bulbs li:nth-child(4n + 1) { --bulb-color: #e63333; }
+    .christmas-bulbs li:nth-child(4n + 2) { --bulb-color: #25b954; }
+    .christmas-bulbs li:nth-child(4n + 3) { --bulb-color: #2776ff; }
+    .christmas-bulbs li:nth-child(4n) { --bulb-color: #dbc010; }
+    .christmas-bulbs li:nth-child(3n + 2) { animation-delay: -0.7s; }
+    .christmas-bulbs li:nth-child(3n) { animation-delay: -2s; }
+
+    @keyframes christmas-bulb-flash {
+      0%, 100% { filter: brightness(1.2); }
+      50% { filter: brightness(0.7); }
+    }
 
     @media (prefers-reduced-motion: reduce) {
       .snowflake, .snowflake .inner { animation: none !important; }
+      .christmas-bulbs li { animation: none; }
+    }
+
+    @media (width <= 100em) {
+      .christmas-bulbs .long-wire { display: none; }
+      .christmas-bulbs .small-wire { display: block; }
+      .christmas-bulbs ul { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+      .christmas-bulbs li:nth-child(n + 7) { display: none; }
     }
 
     @media (width <= 37.5em) {
       .snowflake {
         display: none;
       }
+
+      .christmas-bulbs {
+        display: none;
+      }
     }
   </style>
-  <!-- Snowfall CSS end -->
+  <!-- Festive CSS end -->
   <link rel="stylesheet" href="/css/sheets.d4892955d0.css" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="/css/sheets.d4892955d0.css"></noscript>
   <script defer src="/js/sheets.649ddb7d7b.js" integrity="sha384-SMoz82wfP+6E274NSRN2KSbOFqNmPvN1a6TJX2muNqY3GpIrAiDGvMZhmhyQ7uyy"></script>
@@ -219,6 +302,24 @@
       </ul>
     </div>
   </nav>
+  <!-- Christmas bulbs start -->
+  <div class="christmas-bulbs" aria-hidden="true">
+    <svg viewBox="0 0 1200 36" preserveAspectRatio="none">
+      <path class="long-wire" d="M0 2 C37.5 2 37.5 30 75 30 S112.5 2 150 2 S187.5 30 225 30 S262.5 2 300 2 S337.5 30 375 30 S412.5 2 450 2 S487.5 30 525 30 S562.5 2 600 2 S637.5 30 675 30 S712.5 2 750 2 S787.5 30 825 30 S862.5 2 900 2 S937.5 30 975 30 S1012.5 2 1050 2 S1087.5 30 1125 30 S1162.5 2 1200 2"/>
+      <path class="small-wire" d="M0 2 C50 2 50 30 100 30 S150 2 200 2 S250 30 300 30 S350 2 400 2 S450 30 500 30 S550 2 600 2 S650 30 700 30 S750 2 800 2 S850 30 900 30 S950 2 1000 2 S1050 30 1100 30 S1150 2 1200 2"/>
+    </svg>
+    <ul>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+    </ul>
+  </div>
+  <!-- Christmas bulbs end -->
 
   <nav id="sidebar" aria-labelledby="sidebar-title" aria-hidden="true" inert>
     <div class="sidebar-header">
