@@ -4,6 +4,17 @@ This document lists all notable changes to [Elden Ring Completion Sheets](https:
 
 Dates use the `YYYY-MM-DD` format.
 
+## 2026-12-03
+
+### Features
+
+- Added new video showing non-respawning crafting materials in Mt. Gelmir.
+- Added new video showing non-respawning crafting materials in Mountaintops of the Giants.
+- Added new note step to West Mountaintops using the new mountaintops video to show how to cross the Heretical Rise bridge.
+- Added rare crafting materials to "What's included in the Walkthrough" section on the FAQ now that they are covered.
+- Added temporary festive lights hanging from the navigation bar.
+- Re-added temporary festive snow from last year.
+
 ## 2026-11-22
 
 ### Fixes
