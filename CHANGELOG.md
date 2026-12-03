@@ -9,11 +9,12 @@ Dates use the `YYYY-MM-DD` format.
 ### Features
 
 - Added new video showing non-respawning crafting materials in Mt. Gelmir.
+- Added new video showing non-respawning crafting materials in Leyndell, Royal Capital.
 - Added new video showing non-respawning crafting materials in Mountaintops of the Giants.
 - Added new note step to West Mountaintops using the new mountaintops video to show how to cross the Heretical Rise bridge.
 - Added rare crafting materials to "What's included in the Walkthrough" section on the FAQ now that they are covered.
 - Added temporary festive lights hanging from the navigation bar.
-- Re-added temporary festive snow from last year.
+- Re-added temporary festive snow from last year and updated each snowflake position to look more natural.
 
 ## 2026-11-22
 
