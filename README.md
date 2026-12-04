@@ -39,7 +39,7 @@ Please open an issue or leave a comment on the [Steam Guide](https://steamcommun
   - [x] Mt. Gelmir
   - [x] Leyndell
   - [x] Mountaintops of the Giants
-  - [ ] Consecrated Snowfield
+  - [x] Consecrated Snowfield
   - [ ] Haligtree
   - [ ] Crumbling Farum Azula
   - [ ] DLC
