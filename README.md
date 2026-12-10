@@ -40,8 +40,9 @@ Please open an issue or leave a comment on the [Steam Guide](https://steamcommun
   - [x] Leyndell
   - [x] Mountaintops of the Giants
   - [x] Consecrated Snowfield
-  - [ ] Haligtree
-  - [ ] Crumbling Farum Azula
+  - [x] Mohgwyn Palace
+  - [x] Haligtree
+  - [x] Crumbling Farum Azula
   - [ ] DLC
 - [ ] Rewrite the Walkthrough to its final version
 - [ ] Rewrite the DLC Walkthrough to its final version
