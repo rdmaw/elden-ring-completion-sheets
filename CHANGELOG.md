@@ -4,6 +4,18 @@ This document lists all notable changes to [Elden Ring Completion Sheets](https:
 
 Dates use the `YYYY-MM-DD` format.
 
+## 2026-12-11
+
+### Features
+
+- Added new missables: Witch's Glintstone Crown, Crystal Barrage, Scholar's Armament, Scholar's Shield, Sellen's Bell Bearing, Jar, Shard of Alexander, Alexander's Innards, and Companion Jar (on the Talismans sheet).
+- Added additional info to the following missables: Eccentric's Set, Eccentric's Hood, Eccentric's Armor, Eccentric's Manchettes, Eccentric's Breeches, Glintstone Kris, Lusat's Set, Lusat's Glintstone Crown, Lusat's Robe, Lusat's Manchettes, Old Sorcerer's Legwraps, Azur's Set, Azur's Glintstone Crown, Azur's Glintstone Robe, Azur's Manchettes, Triumphant Delight, and Companion Jar.
+- Added additional info to each Festival skip note on the Questlines sheet for Sellen, Jerren, and Alexander.
+- Added new video showing non-respawning crafting materials in Consecrated Snowfield.
+- Added new video showing non-respawning crafting materials in Mohgwyn Palace.
+- Added new video showing non-respawning crafting materials in Miquella's Haligtree.
+- Added new video showing non-respawning crafting materials in Crumbling Farum Azula.
+
 ## 2026-12-03
 
 ### Features
