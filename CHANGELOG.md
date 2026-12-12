@@ -4,6 +4,12 @@ This document lists all notable changes to [Elden Ring Completion Sheets](https:
 
 Dates use the `YYYY-MM-DD` format.
 
+## 2026-12-12
+
+### Features
+
+- Added a missing Gravel Stone pick up from Guardians' Garrison to East Mountaintops in the Walkthrough. (#14)
+
 ## 2026-12-11
 
 ### Features
