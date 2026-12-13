@@ -43,7 +43,10 @@ Please open an issue or leave a comment on the [Steam Guide](https://steamcommun
   - [x] Mohgwyn Palace
   - [x] Haligtree
   - [x] Crumbling Farum Azula
-  - [ ] DLC
+  - [ ] Gravesite Plain
+  - [ ] Cerulean Coast
+  - [ ] Scadu Altus
+  - [ ] Rauh Base
 - [ ] Rewrite the Walkthrough to its final version
 - [ ] Rewrite the DLC Walkthrough to its final version
 - [ ] Rewrite the NPC Walkthrough to its final version
