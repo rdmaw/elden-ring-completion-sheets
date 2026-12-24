@@ -43,8 +43,8 @@ Please open an issue or leave a comment on the [Steam Guide](https://steamcommun
   - [x] Mohgwyn Palace
   - [x] Haligtree
   - [x] Crumbling Farum Azula
-  - [ ] Gravesite Plain
-  - [ ] Cerulean Coast
+  - [x] Gravesite Plain
+  - [x] Cerulean Coast
   - [ ] Scadu Altus
   - [ ] Rauh Base
 - [ ] Rewrite the Walkthrough to its final version
